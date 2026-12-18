@@ -88,12 +88,11 @@
             quick-tap-ms = <180>;
         };
 
-        scroll_up_down: mouse_wheel_up_down {
+        scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
-
-            tap-ms = <20>;
+            bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
+            tap-ms = <20>; // スクロールが反応しない場合は 20〜100 の間で調整
         };
     };
 
@@ -108,7 +107,7 @@
 &kp LCTRL       &kp LALT        &kp LEFT_GUI  &kp TAB           &lt 1 SPACE  &lt 2 SPACE      &kp BACKSPACE  &lt 2 BACKSPACE                                                   &kp RCTRL
             >;
 
-            sensor-bindings = <&msc SCRL_UP &msc SCRL_DOWN>;
+            sensor-bindings = <&scroll_up_down>;
             display-name = "BASE";
         };
 
