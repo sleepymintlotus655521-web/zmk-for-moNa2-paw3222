@@ -1,7 +1,7 @@
 /*
  * SPDX-License-Identifier: MIT
  */
-
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 100
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
