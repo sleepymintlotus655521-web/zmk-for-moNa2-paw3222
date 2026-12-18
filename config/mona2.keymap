@@ -92,7 +92,7 @@
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
-            tap-ms = <20>; // スクロールが反応しない場合は 20〜100 の間で調整
+            tap-ms = <21>; // スクロールが反応しない場合は 20〜100 の間で調整
         };
     };
 
